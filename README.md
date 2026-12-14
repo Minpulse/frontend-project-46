@@ -24,9 +24,15 @@ cd frontend-project-46
 
 ### Демонстрация работы
 
-[![asciicast](https://asciinema.org)](https://asciinema.org/a/sJMeKD57HEBnjMGe)
+[![gendiff -h](https://asciinema.org)](https://asciinema.org/a/sJMeKD57HEBnjMGe)
 
+[![gendiff __fixtures__/file1.json __fixtures__/file2.json](https://asciinema.org)](https://asciinema.org/a/SC9YYPLc6yUeWET0)
 
+[![gendiff __fixtures__/file1.yml __fixtures__/file2.yml](https://asciinema.org)](https://asciinema.org/a/T7xbYbvRcx3mRFJV)
+
+[![gendiff --format plain __fixtures__/file1.json __fixtures__/file2.json](https://asciinema.org)](https://asciinema.org/a/t9CdWZeS1j9PyXen)
+
+[![gendiff --format json __fixtures__/file1.json __fixtures__/file2.json](https://asciinema.org)](https://asciinema.org/a/0rJzTzP4PKC7nEJ3)
 
 ---
 
