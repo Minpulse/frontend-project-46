@@ -12,10 +12,12 @@ const options = {
         type: "boolean",
         short: "V",
     },
-    format: {
-        type: "string",
-        short: "f",
-    },
+      format: {
+    type: 'string',
+    short: 'f',
+    default: 'stylish',
+  },
+
 };
 
 const { values, positionals } = parseArgs({ options, allowPositionals: true });
@@ -27,7 +29,7 @@ Compares two configuration files and shows a difference.
 
 Options:
   -V, --version        output the version number
-  -f, --format <type>  output format
+  -f, --format <type>  output format (default: "stylish")
   -h, --help           display help for command`);
     process.exit(0);
 }

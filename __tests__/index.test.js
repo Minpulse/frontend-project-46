@@ -12,11 +12,12 @@ const readFile = (filename) => fs.readFileSync(getFixturePath(filename), 'utf-8'
   .replace(/\r\n/g, '\n')
   .trim();
 
-
-test('compare flat json and yaml files', () => {
-  const expected = readFile('expected_flat.txt');
-
-  expect(genDiff(getFixturePath('file1.json'), getFixturePath('file2.json'))).toBe(expected);
-  expect(genDiff(getFixturePath('file1.yml'), getFixturePath('file2.yml'))).toBe(expected);
-  expect(genDiff(getFixturePath('file1.json'), getFixturePath('file2.yml'))).toBe(expected);
+test.each([
+  ['file1.json', 'file2.json'],
+  ['file1.yml', 'file2.yml'],
+  ['file1.json', 'file2.yml'],
+])('compare %s and %s in stylish format', (file1, file2) => {
+  const expected = readFile('expected_stylish.txt');
+  expect(genDiff(getFixturePath(file1), getFixturePath(file2))).toBe(expected);
+  expect(genDiff(getFixturePath(file1), getFixturePath(file2), 'stylish')).toBe(expected);
 });
