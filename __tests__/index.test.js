@@ -16,8 +16,11 @@ test.each([
   ['file1.json', 'file2.json'],
   ['file1.yml', 'file2.yml'],
   ['file1.json', 'file2.yml'],
-])('compare %s and %s in stylish format', (file1, file2) => {
-  const expected = readFile('expected_stylish.txt');
-  expect(genDiff(getFixturePath(file1), getFixturePath(file2))).toBe(expected);
-  expect(genDiff(getFixturePath(file1), getFixturePath(file2), 'stylish')).toBe(expected);
+])('compare %s and %s in stylish and plain formats', (file1, file2) => {
+  const expectedStylish = readFile('expected_stylish.txt');
+  const expectedPlain = readFile('expected_plain.txt');
+
+  expect(genDiff(getFixturePath(file1), getFixturePath(file2))).toBe(expectedStylish);
+  expect(genDiff(getFixturePath(file1), getFixturePath(file2), 'stylish')).toBe(expectedStylish);
+  expect(genDiff(getFixturePath(file1), getFixturePath(file2), 'plain')).toBe(expectedPlain);
 });
