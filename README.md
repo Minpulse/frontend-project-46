@@ -22,7 +22,11 @@ cd frontend-project-46
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+### Демонстрация работы
+
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/sJMeKD57HEBnjMGe)
+
+
 
 ---
 
