@@ -1,36 +1,32 @@
 {
-    "name": "@hexlet/code",
-    "version": "1.0.0",
-    "description": "Compares two configuration files and shows a difference.",
-    "homepage": "https://github.com/Minpulse/frontend-project-46#readme",
-    "bugs": {
-        "url": "https://github.com/Minpulse/frontend-project-46/issues"
-    },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/Minpulse/frontend-project-46.git"
-    },
-    "license": "ISC",
-    "author": "",
-    "type": "module",
-    "main": "index.js",
-    "bin": {
-        "gendiff": "bin/gendiff.js"
-    },
-    "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1",
-        "test:coverage": "vitest run --coverage",
-        "lint": "eslint .",
-        "git": "git add . && git commit -m \"update\" && git push"
-    },
-    "dependencies": {
-        "lodash": "^4.18.1"
-    },
-    "devDependencies": {
-        "@eslint/js": "^10.0.1",
-        "@vitest/coverage-v8": "^5.1.2",
-        "eslint": "^10.17.0",
-        "globals": "^17.15.0",
-        "vitest": "^5.1.2"
-    }
+  "name": "@hexlet/code",
+  "version": "1.0.0",
+  "description": "Compares two configuration files and shows a difference.",
+  "homepage": "https://github.com/Minpulse/frontend-project-46#readme",
+  "bugs": {
+    "url": "https://github.com/Minpulse/frontend-project-46/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Minpulse/frontend-project-46.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "gendiff": "bin/gendiff.js"
+  },
+"scripts": {
+  "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+  "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage",
+  "git": "git add . && git commit -m \"update\" && git push"
+},
+  "dependencies": {
+    "js-yaml": "^5.6.0",
+    "lodash": "^4.18.1"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
 }
